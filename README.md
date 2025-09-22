@@ -85,9 +85,14 @@ streamlit run app.py
 
 ```
 ├── app.py              # Streamlit 메인 애플리케이션
+├── api_test.py         # OpenAI API 테스트 스크립트
 ├── requirements.txt    # Python 의존성
-├── README.md          # 프로젝트 설명서
-└── test.py            # 기존 테스트 파일
+├── env.example         # 환경 변수 예시 파일
+├── README.md           # 프로젝트 설명서
+├── output.png          # 생성된 이미지 파일
+├── utils/              # 유틸리티 모듈
+│   └── util.py         # 이미지 데이터 처리 유틸리티
+└── venv/               # Python 가상환경 (로컬 개발용)
 ```
 
 ## 주의사항
